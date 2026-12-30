@@ -1,7 +1,6 @@
+# Data Analytics Project – Documentation & Publishing Checklist
 
-Data Analytics Project – Documentation & Publishing Checklist
-
-1. Purpose
+## 1. Purpose
 
 This checklist provides a standardized review process for auditing, documenting, and publishing Data Analytics projects on GitHub.
 
@@ -9,39 +8,41 @@ It ensures that project documentation accurately represents the actual deliverab
 
 ---
 
-2. Project Information
+## 2. Project Information
 
-Attribute| Details
-Project Name| [Project Name]
-Business Domain| [Domain]
-Project Type| [Sample / Course / Real]
-Project Status| [Completed / In Progress]
-Repository| [GitHub Repository URL]
-Review Date| [Date]
-Publication Permission| [Yes / No / Restricted]
+| Attribute | Details |
+|---|---|
+| Project Name | [Project Name] |
+| Business Domain | [Domain] |
+| Project Type | [Sample / Course / Real] |
+| Project Status | [Completed / In Progress] |
+| Repository | [GitHub Repository URL] |
+| Review Date | [Date] |
+| Publication Permission | [Yes / No / Restricted] |
 
 ---
 
-3. Project Structure Audit
+## 3. Project Structure Audit
 
 Check whether the required folders and files are present.
 
-Component| Present| Missing| Not Applicable
-Root README.md| ☐| ☐| ☐
-Data Folder| ☐| ☐| ☐
-Python Scripts| ☐| ☐| ☐
-Python Notebooks| ☐| ☐| ☐
-SQL Files| ☐| ☐| ☐
-Power BI Files| ☐| ☐| ☐
-Excel Reports| ☐| ☐| ☐
-Presentation| ☐| ☐| ☐
-Documentation| ☐| ☐| ☐
+| Component | Present | Missing | Not Applicable |
+|---|---|---|---|
+| Root README.md | ☐ | ☐ | ☐ |
+| Data Folder | ☐ | ☐ | ☐ |
+| Python Scripts | ☐ | ☐ | ☐ |
+| Python Notebooks | ☐ | ☐ | ☐ |
+| SQL Files | ☐ | ☐ | ☐ |
+| Power BI Files | ☐ | ☐ | ☐ |
+| Excel Reports | ☐ | ☐ | ☐ |
+| Presentation | ☐ | ☐ | ☐ |
+| Documentation | ☐ | ☐ | ☐ |
 
-Rule: Mark components as Not Applicable when they are not part of the project.
+**Rule:** Mark components as Not Applicable when they are not part of the project.
 
 ---
 
-4. Data Quality & Preparation Audit
+## 4. Data Quality & Preparation Audit
 
 - [ ] Original data source is documented.
 - [ ] Dataset format is identified.
@@ -55,9 +56,9 @@ Rule: Mark components as Not Applicable when they are not part of the project.
 
 ---
 
-5. Python & SQL Audit
+## 5. Python & SQL Audit
 
-Python
+### Python
 
 - [ ] Python scripts are organized.
 - [ ] Notebooks are included where applicable.
@@ -65,7 +66,7 @@ Python
 - [ ] Code comments and descriptions are understandable.
 - [ ] Scripts have been tested.
 
-SQL
+### SQL
 
 - [ ] Database schema is documented.
 - [ ] Table structures are available.
@@ -77,9 +78,9 @@ SQL
 
 ---
 
-6. Power BI & Excel Audit
+## 6. Power BI & Excel Audit
 
-Power BI
+### Power BI
 
 - [ ] Data model is documented.
 - [ ] Table relationships are reviewed.
@@ -89,7 +90,7 @@ Power BI
 - [ ] Dashboard visuals are readable.
 - [ ] Filters and interactions are tested.
 
-Excel
+### Excel
 
 - [ ] Excel workbooks are organized.
 - [ ] EDA reports are available where applicable.
@@ -99,7 +100,7 @@ Excel
 
 ---
 
-7. Documentation Audit
+## 7. Documentation Audit
 
 - [ ] Root README.md is available.
 - [ ] Project overview is documented.
@@ -116,7 +117,7 @@ Excel
 
 ---
 
-8. GitHub Links Validation
+## 8. GitHub Links Validation
 
 - [ ] All folder links point to the correct folders.
 - [ ] Important file links open the correct files.
@@ -128,7 +129,7 @@ Excel
 
 ---
 
-9. Security & Publication Audit
+## 9. Security & Publication Audit
 
 - [ ] Publication permission is verified.
 - [ ] No passwords or API keys are included.
@@ -137,12 +138,12 @@ Excel
 - [ ] Dataset licensing is checked.
 - [ ] Large files are reviewed.
 - [ ] Temporary and unnecessary files are removed.
-- [ ] ".gitignore" is configured appropriately.
+- [ ] `.gitignore` is configured appropriately.
 - [ ] External dataset hosting is documented where required.
 
 ---
 
-10. Accuracy & Completeness Review
+## 10. Accuracy & Completeness Review
 
 - [ ] README claims match actual project files.
 - [ ] Missing components are clearly identified.
@@ -155,27 +156,28 @@ Excel
 
 ---
 
-11. Final Publishing Decision
+## 11. Final Publishing Decision
 
-Review Status| Meaning
-Ready to Publish| All critical checks passed
-Needs Revision| Documentation or project issues remain
-Restricted| Publication permission is unavailable
-Not Ready| Critical files, validations or security checks are incomplete
+| Review Status | Meaning |
+|---|---|
+| Ready to Publish | All critical checks passed |
+| Needs Revision | Documentation or project issues remain |
+| Restricted | Publication permission is unavailable |
+| Not Ready | Critical files, validations or security checks are incomplete |
 
-Final Status: [Ready to Publish / Needs Revision / Restricted / Not Ready]
+**Final Status:** [Ready to Publish / Needs Revision / Restricted / Not Ready]
 
-Reviewed By: [Name]
+**Reviewed By:** [Name]
 
-Review Date: [Date]
+**Review Date:** [Date]
 
-Remarks:
+**Remarks:**
 
 [Document any remaining issues or required improvements.]
 
 ---
 
-12. Final Publishing Checklist
+## 12. Final Publishing Checklist
 
 - [ ] Final project structure verified.
 - [ ] README reviewed.
@@ -187,8 +189,8 @@ Remarks:
 
 ---
 
-Document: Project Documentation & Publishing Checklist
+**Document:** Project Documentation & Publishing Checklist
 
-Version: 1.0
+**Version:** 1.0
 
-Purpose: Standardized Data Analytics Project Review and GitHub Publishing
+**Purpose:** Standardized Data Analytics Project Review and GitHub Publishing
