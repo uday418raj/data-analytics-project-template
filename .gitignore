@@ -1,31 +1,25 @@
-============================================================
+# ============================================================
+# DATA ANALYTICS PROJECT - GITIGNORE
+# ============================================================
 
-DATA ANALYTICS PROJECT - GITIGNORE
-
-============================================================
-
-Python Cache
-
-pycache/
+# Python Cache
+__pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 
-Jupyter Notebook
-
+# Jupyter Notebook
 .ipynb_checkpoints/
 
-Python Virtual Environments
-
+# Python Virtual Environments
 venv/
 env/
 .venv/
 ENV/
 
-Environment Variables and Credentials
-
+# Environment Variables and Credentials
 .env
 .env.*
 !.env.example
@@ -35,67 +29,51 @@ service-account.json
 *.pem
 *.key
 
-Temporary and Backup Files
-
+# Temporary and Backup Files
 *.tmp
 *.temp
 *.bak
 *.old
-.log
-~$
+*.log
+~$*
 *.swp
 *.swo
 
-Operating System Files
-
+# Operating System Files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-IDE and Editor Settings
-
+# IDE and Editor Settings
 .vscode/
 .idea/
 
-Excel Temporary Files
-
-~$.xlsx
-~$.xls
+# Excel Temporary Files
+~$*.xlsx
+~$*.xls
 ~$*.xlsm
 
-Power BI Temporary Files
-
+# Power BI Temporary Files
 *.pbi/cache.abf
 *.pbi/localSettings.json
 *.pbix.tmp
 
-Database Temporary Files
-
+# Database Temporary Files
 *.db-journal
 *.sqlite-journal
 
-Generated Reports and Exports (Optional)
+# Generated Reports and Exports (Optional)
+# Uncomment if these generated files should not be tracked:
+# output/
+# exports/
+# temp/
 
-Uncomment if these generated files should not be tracked:
+# Large or Restricted Data (Review Before Publishing)
+# Uncomment these patterns only when appropriate:
+# 01_data/raw/
+# 01_data/cleaned/
+# 01_data/transformed/
 
-output/
-
-exports/
-
-temp/
-
-Large or Restricted Data (Review Before Publishing)
-
-Uncomment these patterns only when appropriate:
-
-01_data/raw/
-
-01_data/cleaned/
-
-01_data/transformed/
-
-============================================================
-
-END OF GITIGNORE
-
-============================================================
+# ============================================================
+# END OF GITIGNORE
+# ============================================================
