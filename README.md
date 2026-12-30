@@ -20,6 +20,29 @@ It helps ensure:
 - Proper GitHub publishing practices.
 
 ---
+---
+
+## Reusable Automation Framework
+
+This documentation framework works alongside a separate AI-assisted automation framework used across multiple Data Analytics projects.
+
+The automation framework contains reusable Python scripts, AI prompts, and workflows for data preparation, analysis, reporting, and dashboard development.
+
+Project-specific outputs and business insights are maintained in their respective project repositories.
+
+**Explore the Automation Framework:**
+
+[AI-Assisted Data Analytics Reporting Automation Framework](https://github.com/uday418raj/AI-Assisted-Data-Analytics-Reporting-Automation-Framework)
+
+### Repository Separation
+
+| Repository Type | Responsibility |
+|---|---|
+| Project Template Repository | Documentation standards and reusable project templates |
+| Automation Framework Repository | Reusable Python scripts, AI prompts and automation workflows |
+| Individual Project Repository | Project-specific analysis, reports, dashboards and business insights |
+
+---
 
 ## Repository Contents
 
