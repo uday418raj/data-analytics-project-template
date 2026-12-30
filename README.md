@@ -1,4 +1,4 @@
-Data Analytics Project Template
+# Data Analytics Project Template
 
 A standardized framework for organizing, documenting, reviewing, and publishing Data Analytics projects on GitHub.
 
@@ -6,7 +6,7 @@ This repository provides reusable templates, folder structures, naming conventio
 
 ---
 
-Repository Purpose
+## Repository Purpose
 
 The purpose of this repository is to establish a common documentation and project organization standard for Data Analytics projects across multiple business domains.
 
@@ -21,19 +21,21 @@ It helps ensure:
 
 ---
 
-Repository Contents
+## Repository Contents
 
-Resource| Description| Link
-README Template| Standard format for project documentation| "View Template" (./templates/README_TEMPLATE.md)
-Project Structure| Folder organization and naming conventions| "View Structure" (./templates/PROJECT_STRUCTURE.md)
-Documentation Checklist| Project audit and publishing checklist| "View Checklist" (./templates/DOCUMENTATION_CHECKLIST.md)
+| Resource | Description | Link |
+| --- | --- | --- |
+| README Template | Standard format for project documentation | [View Template](<./templates/README_TEMPLATE.md>) |
+| Project Structure | Folder organization and naming conventions | [View Structure](<./templates/PROJECT_STRUCTURE.md>) |
+| Documentation Checklist | Project audit and publishing checklist | [View Checklist](<./templates/DOCUMENTATION_CHECKLIST.md>) |
 
 ---
 
-Standard Project Structure
+## Standard Project Structure
 
 The following structure serves as the recommended organization for Data Analytics projects.
 
+``` text
 project_name/
 │
 ├── README.md
@@ -44,12 +46,13 @@ project_name/
 ├── 05_excel/
 ├── 06_presentation/
 └── 07_documentation/
+```
 
 The structure can be modified depending on the tools, deliverables, and requirements of individual projects.
 
 ---
 
-How to Use This Repository
+## How to Use This Repository
 
 Follow these steps when starting a new Data Analytics project:
 
@@ -65,7 +68,7 @@ Follow these steps when starting a new Data Analytics project:
 
 ---
 
-Supported Project Domains
+## Supported Project Domains
 
 This framework can be used for projects involving:
 
@@ -80,7 +83,7 @@ This framework can be used for projects involving:
 
 ---
 
-Documentation Principles
+## Documentation Principles
 
 1. Document only actual project deliverables.
 2. Do not claim tools or processes that were not used.
@@ -92,27 +95,27 @@ Documentation Principles
 
 ---
 
-Related Projects
+## Related Projects
 
 Explore my Data Analytics Portfolio:
 
-- "GitHub Profile" (https://github.com/uday418raj)
-- "Consumer Lending Analysis" (https://github.com/uday418raj/consumer-lending-analysis)
+- [GitHub Profile](<https://github.com/uday418raj>)
+- [Consumer Lending Analysis](<https://github.com/uday418raj/consumer-lending-analysis>)
 
 Additional projects will be linked here as they are published.
 
 ---
 
-Author
+## Author
 
-Uday Raj
+**Uday Raj**
 
 - GitHub: https://github.com/uday418raj
 
 ---
 
-Repository Type: Reusable Project Documentation Framework
+**Repository Type:** Reusable Project Documentation Framework
 
-Version: 1.0
+**Version:** 1.0
 
-Status: In Progress
+**Status:** In Progress
