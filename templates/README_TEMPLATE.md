@@ -1,130 +1,175 @@
 # Data Analytics Project – README Template
 
-> A comprehensive data analytics project focused on solving business problems through data preparation, analysis, visualization, and actionable insights.
+> A data analytics project focused on solving business problems through data preparation, analysis, visualization, and actionable business insights.
 
 ---
 
-## 1\. Project Overview
+## 1. Project Overview
 
-**Project Name:** \[Project Name\]
+**Project Name:** [Project Name]
 
-**Domain:** \[E-commerce / Banking / Healthcare / Retail / Other\]
+**Domain:** [E-commerce / Banking / Healthcare / Retail / Other]
 
-**Project Type:** \[Academic / Course / Sample / Real-world\]
+**Project Type:** [Academic / Course / Sample / Real-world]
+
+**Project Status:** [Completed / In Progress]
 
 **Description:**
 
-\[Provide a brief description of the project, its purpose, and the business problem being addressed.\]
+[Briefly describe the project, its purpose, business domain, and analytical approach.]
 
 ---
 
-## 2\. Business Problem
+## 2. Business Problem
 
-\[Explain the business problem, challenges, and why this analysis is important.\]
+[Explain the business problem, challenges, and why this analysis is important.]
 
-## 3\. Project Objectives
+## 3. Project Objectives
 
-- \[Objective 1\]
-- \[Objective 2\]
-- \[Objective 3\]
-- \[Objective 4\]
+- [Objective 1]
+- [Objective 2]
+- [Objective 3]
+- [Objective 4]
 
-## 4\. Dataset Information
+## 4. Dataset Information
 
 | Attribute | Details |
-| --- | --- |
-| Dataset Source | \[Source\] |
-| Data Type | \[Sample / Course / Real\] |
-| Number of Records | \[Count\] |
-| Number of Tables | \[Count\] |
-| Data Format | \[CSV / XLSX / SQL\] |
-| Publication Permission | \[Yes / No / Restricted\] |
+|---|---|
+| Dataset Source | [Source] |
+| Data Type | [Sample / Course / Real] |
+| Number of Records | [Count / Not Disclosed] |
+| Number of Tables | [Count] |
+| Data Format | [CSV / XLSX / SQL / Other] |
+| Publication Permission | [Yes / No / Restricted] |
+| Dataset Availability | [Included / External Link / Restricted / Not Included] |
 
-**Note:** Dataset availability and access restrictions are documented here. Sensitive or restricted data is not published.
+**Data Access Note:**
 
-## 5\. Tools \& Technologies
+[Explain whether the original dataset is included, externally hosted, restricted, or unavailable for public distribution.]
+
+---
+
+## 5. Tools & Technologies
+
+List only the tools actually used in the project.
 
 - Microsoft Excel
+- Power Query
 - Python
 - MySQL
 - Power BI
-- Power Query
 - DAX
 - GitHub
+- AI Tools: [Specify if applicable]
 
-*List only the tools actually used in the project.*
+---
 
-## 6\. Project Structure \& Navigation
+## 6. Project Structure & Navigation
 
 | Folder | Description | Link |
-| --- | --- | --- |
-| Data | Raw, cleaned and transformed datasets | [View Data](<./01_data/>) |
-| Python | Scripts and notebooks | [View Python](<./02_python/>) |
-| SQL | Schema, loading, validation and queries | [View SQL](<./03_sql/>) |
-| Power BI | Data model, DAX and dashboard | [View Power BI](<./04_power_bi/>) |
-| Excel | Reports, charts and analysis | [View Excel](<./05_excel/>) |
-| Presentation | Business presentation | [View Presentation](<./06_presentation/>) |
-| Documentation | Supporting project reports | [View Documentation](<./07_documentation/>) |
+|---|---|---|
+| Data | Dataset information and available data resources | [View Data](./01_data/) |
+| SQL | Database schema, loading, validation and queries | [View SQL](./03_sql/) |
+| Power BI | Data model, DAX and dashboard files | [View Power BI](./04_power_bi/) |
+| Excel | EDA reports, charts and validation | [View Excel](./05_excel/) |
+| Presentation | Business presentation | [View Presentation](./06_presentation/) |
+| Documentation | Supporting project documentation | [View Documentation](./07_documentation/) |
 
-*Remove links to folders that are not part of the project.*
+**Note:** Include only folders that actually exist in the repository. Update folder names and links according to the actual project structure.
 
-## 7\. Analysis Workflow
+---
+
+## 7. External Tools & Automation Frameworks
+
+This project may use reusable scripts, prompts, libraries, or automation frameworks maintained in separate repositories.
+
+| Resource | Purpose | Repository |
+|---|---|---|
+| Python Automation | [Purpose] | [View Repository](REPOSITORY_URL) |
+| AI Prompt Framework | [Purpose] | [View Repository](REPOSITORY_URL) |
+| Other Resources | [Purpose] | [View Repository](REPOSITORY_URL) |
+
+**Important:**
+
+- Reusable tools and scripts are maintained separately where applicable.
+- Project-specific outputs and analytical results are maintained in this repository.
+- Do not duplicate shared automation scripts unnecessarily.
+- Remove this section or unused rows when no external framework is used.
+
+---
+
+## 8. Analysis Workflow
+
+Document the actual analytical workflow followed in the project.
 
 1. Data Understanding and Profiling
 2. Data Cleaning and Preparation
 3. Database Design and Data Loading
 4. SQL Analysis and Business Queries
 5. Exploratory Data Analysis
-6. Power BI Data Modeling and DAX
+6. Data Modeling and DAX Development
 7. Dashboard Development
 8. Business Insights and Recommendations
 9. Final Documentation and Presentation
 
-*Include only completed or applicable stages.*
+*Include only applicable and completed stages.*
 
-## 8\. Key Deliverables
+---
+
+## 9. Key Deliverables
 
 | Deliverable | Description | Link |
-| --- | --- | --- |
-| Data Preparation | \[Description\] | [View](<./01_data/>) |
-| SQL Analysis | \[Description\] | [View](<./03_sql/>) |
-| EDA Reports | \[Description\] | [View](<./05_excel/>) |
-| Power BI Dashboard | \[Description\] | [View](<./04_power_bi/>) |
-| Presentation | \[Description\] | [View](<./06_presentation/>) |
+|---|---|---|
+| Data Preparation | [Description] | [Folder/File Link] |
+| SQL Analysis | [Description] | [Folder/File Link] |
+| EDA Reports | [Description] | [Folder/File Link] |
+| Power BI Dashboard | [Description] | [Folder/File Link] |
+| Business Presentation | [Description] | [Folder/File Link] |
 
-## 9\. Key Business Insights
+---
 
-1. **\[Insight 1\]:** \[Finding and business impact.\]
-2. **\[Insight 2\]:** \[Finding and business impact.\]
-3. **\[Insight 3\]:** \[Finding and business impact.\]
+## 10. Key Business Insights
 
-## 10\. Dashboard Preview
+1. **[Insight 1]:** [Finding and business impact.]
+2. **[Insight 2]:** [Finding and business impact.]
+3. **[Insight 3]:** [Finding and business impact.]
 
-\[Insert dashboard screenshot here.\]
+*Insights must be supported by actual analysis results.*
 
-**Dashboard Files:** [View Dashboard](<./04_power_bi/>)
+---
 
-## 11\. Limitations \& Assumptions
+## 11. Dashboard Preview
 
-- \[Data limitations\]
-- \[Business assumptions\]
-- \[Technical limitations\]
-- \[Missing or unavailable components\]
+[Insert an actual dashboard screenshot here.]
 
-## 12\. Author \& Contact
+**Dashboard Files:** [View Dashboard](./04_power_bi/)
+
+---
+
+## 12. Limitations & Assumptions
+
+- [Dataset limitations]
+- [Business assumptions]
+- [Technical limitations]
+- [Publication restrictions]
+- [Unavailable or incomplete components]
+
+---
+
+## 13. Author & Contact
 
 **Author:** Uday Raj
 
-- GitHub: [GitHub Profile](<https://github.com/uday418raj>)
-- LinkedIn: [LinkedIn Profile](<YOUR_LINKEDIN_URL>)
+- GitHub: [GitHub Profile](https://github.com/uday418raj)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/uday418raj/)
 
 ---
 
 ## Project Status
 
-**Status:** \[Completed / In Progress\]
+**Status:** [Completed / In Progress]
 
-**Last Updated:** \[Date\]
+**Last Updated:** [Date]
 
 ---
 
