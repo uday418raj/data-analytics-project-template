@@ -113,7 +113,7 @@
 
 ## 12\. Author \& Contact
 
-**Author:** \[Uday Raj\]
+**Author:** \Uday Raj\
 
 - GitHub: [GitHub Profile](<https://github.com/uday418raj>)
 - LinkedIn: [LinkedIn Profile](<YOUR_LINKEDIN_URL>)
