@@ -63,7 +63,7 @@ project_name/
 │
 ├── README.md
 ├── 01_data/
-├── 02_python/
+├── 02_python/     # Optional
 ├── 03_sql/
 ├── 04_power_bi/
 ├── 05_excel/
@@ -139,6 +139,6 @@ Additional projects will be linked here as they are published.
 
 **Repository Type:** Reusable Project Documentation Framework
 
-**Version:** 1.0
+**Version:** 2.0
 
-**Status:** In Progress
+**Status:** Completed
